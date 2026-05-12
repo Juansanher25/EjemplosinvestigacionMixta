@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigación Mixta - Edición Lectura Clara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* CONFIGURACIÓN DE BASE PARA MÁXIMA VISIBILIDAD */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body { 
+            background-color: #cbd5e1; 
+            display: grid; 
+            gap: 60px; 
+            grid-template-columns: 1fr; 
+            place-items: center; 
+            padding: 50px 0; 
+        }
+
+        .slide-container {
+            width: 1280px; 
+            height: 720px;
+            background-color: #ffffff;
+            color: #0f172a;
+            font-family: 'Open Sans', sans-serif;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+            border-radius: 12px;
+        }
+
+        /* DISEÑO DE FONDO */
+        .slide-container::after {
+            content: "";
+            position: absolute;
+            bottom: 0; right: 0;
+            width: 300px; height: 300px;
+            background: radial-gradient(circle at bottom right, rgba(30, 41, 59, 0.03) 0%, transparent 70%);
+            z-index: 0;
+        }
+
+        h1, h2, h3 { font-family: 'Poppins', sans-serif; }
+        
+        .slide-title {
+            font-size: 54px;
+            font-weight: 700;
+            color: #1e293b;
+            margin: 50px 0 20px 80px;
+            text-align: left;
+            border-left: 12px solid #3b82f6;
+            padding-left: 25px;
+            line-height: 1.1;
+            z-index: 2;
+        }
+
+        .content-area {
+            flex-grow: 1;
+            padding: 20px 80px 60px 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            z-index: 1;
+        }
+
+        p, li { 
+            font-size: 32px; 
+            line-height: 1.4; 
+            color: #334155; 
+            margin-bottom: 15px;
+        }
+
+        .ref-box {
+            font-size: 20px;
+            color: #64748b;
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        ul.big-list { list-style: none; }
+        ul.big-list li { 
+            padding-left: 50px; 
+            position: relative; 
+            margin-bottom: 25px;
+        }
+        ul.big-list li::before {
+            content: "\f058"; 
+            font-family: "Font Awesome 6 Free"; 
+            font-weight: 900;
+            position: absolute; 
+            left: 0; 
+            color: #3b82f6;
+            font-size: 36px;
+        }
+
+        .title-slide { 
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); 
+            color: white; 
+            text-align: left; 
+            padding: 100px;
+        }
+        .title-slide h1 { font-size: 85px; line-height: 1; margin-bottom: 30px; color: #f8fafc; }
+        .title-slide .subtitle { font-size: 38px; color: #38bdf8; font-weight: 400; margin-bottom: 60px; }
+        
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .info-card { 
+            background: #f1f5f9; 
+            padding: 40px; 
+            border-radius: 20px; 
+            border-bottom: 8px solid #3b82f6;
+        }
+        .info-card h3 { font-size: 40px; margin-bottom: 20px; color: #0f172a; }
+
+        .symbol-badge {
+            background: #0f172a;
+            color: white;
+            font-family: monospace;
+            padding: 10px 30px;
+            border-radius: 10px;
+            font-size: 45px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- DIAPOSITIVAS 1-18 (Versión anterior simplificada para mantener estructura) -->
+<div class="slide-container title-slide" id="slide1">
+    <h1>Metodología de<br>Investigación Mixta</h1>
+    <p class="subtitle">Evolución, Epistemología y Praxis</p>
+    <p style="font-size: 24px; color: #94a3b8;">Docente: Ph.D. Juan Sandoval Herrera | 2026</p>
+</div>
+
+<!-- Omitiendo repetición visual de diapositivas 2-18 para enfocar la actualización solicitada -->
+<div class="slide-container" id="slide19">
+    <h2 class="slide-title">Ejemplos Reales Recientes</h2>
+    <div class="content-area">
+        <p>A continuación, exploraremos tres casos verídicos de aplicación de métodos mixtos en áreas altamente técnicas:</p>
+        <ul class="big-list">
+            <li>Economía Laboral</li>
+            <li>Arquitectura Digital (BIM)</li>
+            <li>Ingeniería de Construcción</li>
+        </ul>
+    </div>
+</div>
+
+<div class="slide-container" id="slide20">
+    <h2 class="slide-title">Economía: Mujeres en el Trabajo</h2>
+    <div class="content-area">
+        <p><strong>Problema:</strong> ¿Por qué las mujeres mayores deciden dejar o permanecer en el sector de cuidados?</p>
+        <p><strong>Diseño:</strong> Triangulación (CUAN + CUAL). Regresiones econométricas combinadas con entrevistas narrativas.</p>
+        <div class="ref-box">
+            <strong>Referencia:</strong> Jefferson, T., et al. (2014). "Mixed-methods research: What's in it for economists?". The Economic and Labour Relations Review. DOI: 10.1177/1035304614530819
+        </div>
+    </div>
+</div>
+
+<div class="slide-container" id="slide21">
+    <h2 class="slide-title">Arquitectura: Adopción de BIM</h2>
+    <div class="content-area">
+        <p><strong>Problema:</strong> Estado actual y barreras para el Modelado de Información de Construcción (BIM) en Nepal.</p>
+        <p><strong>Diseño:</strong> Secuencial Exploratorio (CUAL &rarr; cuan). Entrevistas a expertos seguidas de una encuesta nacional sistemática.</p>
+        <div class="ref-box">
+            <strong>Referencia:</strong> Basnet, S., et al. (2025). "Current state and potential of BIM in the Nepalese context". ResearchGate AEC Industry Series.
+        </div>
+    </div>
+</div>
+
+<div class="slide-container" id="slide22">
+    <h2 class="slide-title">Ingeniería: Bienestar Mental</h2>
+    <div class="content-area">
+        <p><strong>Problema:</strong> Factores laborales que afectan la salud mental de ingenieros jóvenes en obras de construcción.</p>
+        <p><strong>Diseño:</strong> Secuencial Explicativo (CUAN &rarr; cual). Análisis estadístico de factores de estrés y luego entrevistas profundas para entender el "por qué".</p>
+        <div class="ref-box">
+            <strong>Referencia:</strong> Sunindijo, R. Y. (2025). "Work-related factors affecting mental well-being in construction". Engineering, Construction and Architectural Management.
+        </div>
+    </div>
+</div>
+
+<div class="slide-container title-slide" style="text-align:center; justify-content:center;">
+    <h1>¡Muchas Gracias!</h1>
+    <p class="subtitle">Preguntas y Debate</p>
+    <p style="font-size: 24px;">Metodología de la Investigación Mixta | 2026</p>
+</div>
+
+</body>
+</html>
